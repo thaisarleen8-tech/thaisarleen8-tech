@@ -1,4 +1,4 @@
-**THAIS ARLEEN**
+**WILLIAM IKEDI**
 
 **SENIOR SOFTWARE ENGINEER | AI ENGINEER | AI MODEL EVALUATION SPECIALIST**
 
@@ -53,4 +53,4 @@ Project**
 
 **CONNECT**
 
-**LinkedIn:https://www.linkedin.com/in/thais-arleen-462747450**
+**LinkedIn:https://www.linkedin.com/in/williams-onuakagha-011b70457/**
